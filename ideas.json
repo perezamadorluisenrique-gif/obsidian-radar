@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "week": "2026-W49",
- "generated": "2026-11-30",
+ "week": "2026-W50",
+ "generated": "2026-12-07",
  "notes": [
   "Gaps are found by comparing words, not meaning: a plugin can solve a request without sharing its vocabulary, so treat \"likelyGap\" as \"worth a look\", not as proof.",
   "Some requests ask for changes to Obsidian itself (core app, mobile apps, Sync, Publish). Those are flagged appLevel and may not be possible as a plugin.",
@@ -10,8 +10,8 @@
  ],
  "forum": {
   "state": "ok",
-  "fetchedAt": "2026-11-30T17:43:05.028Z",
-  "topics": 987,
+  "fetchedAt": "2026-12-07T17:47:03.796Z",
+  "topics": 983,
   "source": "https://forum.obsidian.md"
  },
  "gaps": [
@@ -26,10 +26,10 @@
    ],
    "requests": 1,
    "likes": 1081,
-   "views": 32710,
+   "views": 32988,
    "status": "likely-gap",
-   "coverage": 0.307,
-   "rank": 417.7,
+   "coverage": 0.305,
+   "rank": 422,
    "appLevel": true,
    "firstRequested": "2021-03-26",
    "lastActive": "2026-11-14",
@@ -37,36 +37,36 @@
     {
      "id": "editable-embeds",
      "name": "Editable Embeds",
-     "similarity": 0.307,
-     "downloads": 47,
+     "similarity": 0.305,
+     "downloads": 86,
      "url": "https://obsidian.md/plugins?id=editable-embeds"
     },
     {
      "id": "seamless-embeds",
      "name": "Seamless Embeds",
      "similarity": 0.273,
-     "downloads": 974,
+     "downloads": 995,
      "url": "https://obsidian.md/plugins?id=seamless-embeds"
     },
     {
      "id": "embed-editor",
      "name": "Embed Editor",
-     "similarity": 0.264,
-     "downloads": 2225,
+     "similarity": 0.262,
+     "downloads": 2306,
      "url": "https://obsidian.md/plugins?id=embed-editor"
     },
     {
      "id": "embed-code-file",
      "name": "Embed Code File",
      "similarity": 0.189,
-     "downloads": 9291,
+     "downloads": 9326,
      "url": "https://obsidian.md/plugins?id=embed-code-file"
     },
     {
      "id": "threatback",
      "name": "Threatback",
-     "similarity": 0.185,
-     "downloads": 40,
+     "similarity": 0.186,
+     "downloads": 43,
      "url": "https://obsidian.md/plugins?id=threatback"
     }
    ],
@@ -90,10 +90,10 @@
    ],
    "requests": 1,
    "likes": 799,
-   "views": 38969,
+   "views": 39280,
    "status": "likely-gap",
-   "coverage": 0.332,
-   "rank": 268.8,
+   "coverage": 0.331,
+   "rank": 270.4,
    "appLevel": true,
    "firstRequested": "2022-08-07",
    "lastActive": "2026-07-14",
@@ -101,36 +101,36 @@
     {
      "id": "butter-editor",
      "name": "Butter Editor",
-     "similarity": 0.332,
-     "downloads": 3559,
+     "similarity": 0.331,
+     "downloads": 3618,
      "url": "https://obsidian.md/plugins?id=butter-editor"
     },
     {
      "id": "editor-mode-button",
      "name": "Editor Mode Button",
-     "similarity": 0.282,
-     "downloads": 1705,
+     "similarity": 0.281,
+     "downloads": 1787,
      "url": "https://obsidian.md/plugins?id=editor-mode-button"
     },
     {
      "id": "wysimark-editor",
      "name": "Wysimark Editor",
-     "similarity": 0.266,
-     "downloads": 8747,
+     "similarity": 0.265,
+     "downloads": 8910,
      "url": "https://obsidian.md/plugins?id=wysimark-editor"
     },
     {
      "id": "html-visual-editor",
      "name": "HTML Visual Editor",
-     "similarity": 0.239,
-     "downloads": 894,
+     "similarity": 0.238,
+     "downloads": 912,
      "url": "https://obsidian.md/plugins?id=html-visual-editor"
     },
     {
      "id": "powereditor",
      "name": "Power Editor",
-     "similarity": 0.228,
-     "downloads": 4775,
+     "similarity": 0.229,
+     "downloads": 4941,
      "url": "https://obsidian.md/plugins?id=powereditor"
     }
    ],
@@ -153,48 +153,48 @@
     "customize"
    ],
    "requests": 1,
-   "likes": 665,
-   "views": 31002,
+   "likes": 674,
+   "views": 31284,
    "status": "partly-covered",
-   "coverage": 0.386,
-   "rank": 151.8,
+   "coverage": 0.383,
+   "rank": 158,
    "appLevel": false,
    "firstRequested": "2023-07-31",
-   "lastActive": "2026-10-28",
+   "lastActive": "2026-12-02",
    "closestPlugins": [
     {
      "id": "yaml-properties",
      "name": "YAML Properties",
-     "similarity": 0.386,
-     "downloads": 4264,
+     "similarity": 0.383,
+     "downloads": 4293,
      "url": "https://obsidian.md/plugins?id=yaml-properties"
     },
     {
      "id": "property-order",
      "name": "Property Order",
-     "similarity": 0.31,
-     "downloads": 3142,
+     "similarity": 0.308,
+     "downloads": 3250,
      "url": "https://obsidian.md/plugins?id=property-order"
     },
     {
      "id": "property-reminders",
      "name": "Property Reminders",
      "similarity": 0.303,
-     "downloads": 241,
+     "downloads": 245,
      "url": "https://obsidian.md/plugins?id=property-reminders"
     },
     {
      "id": "property-annotations",
      "name": "Property Annotations",
-     "similarity": 0.298,
-     "downloads": 159,
+     "similarity": 0.296,
+     "downloads": 162,
      "url": "https://obsidian.md/plugins?id=property-annotations"
     },
     {
      "id": "date-linker",
      "name": "Date Linker",
-     "similarity": 0.295,
-     "downloads": 82,
+     "similarity": 0.293,
+     "downloads": 86,
      "url": "https://obsidian.md/plugins?id=date-linker"
     }
    ],
@@ -202,7 +202,7 @@
     {
      "title": "Properties: let the user customize the way Dates/Times are displayed (independently from OS)",
      "url": "https://forum.obsidian.md/t/properties-let-the-user-customize-the-way-dates-times-are-displayed-independently-from-os/64139",
-     "likes": 665,
+     "likes": 674,
      "created": "2023-07-31"
     }
    ]
@@ -218,10 +218,10 @@
    ],
    "requests": 2,
    "likes": 460,
-   "views": 33053,
+   "views": 33144,
    "status": "likely-gap",
-   "coverage": 0.346,
-   "rank": 142.3,
+   "coverage": 0.345,
+   "rank": 143.2,
    "appLevel": false,
    "firstRequested": "2021-05-23",
    "lastActive": "2026-05-21",
@@ -230,35 +230,35 @@
      "id": "lineage",
      "name": "Lineage",
      "similarity": 0.37,
-     "downloads": 25802,
+     "downloads": 25956,
      "url": "https://obsidian.md/plugins?id=lineage"
     },
     {
      "id": "writing-buddy",
      "name": "Writing Buddy",
-     "similarity": 0.325,
-     "downloads": 465,
+     "similarity": 0.324,
+     "downloads": 479,
      "url": "https://obsidian.md/plugins?id=writing-buddy"
     },
     {
      "id": "folio",
      "name": "Folio",
-     "similarity": 0.288,
-     "downloads": 1708,
+     "similarity": 0.291,
+     "downloads": 1781,
      "url": "https://obsidian.md/plugins?id=folio"
     },
     {
      "id": "writing",
      "name": "Writing",
-     "similarity": 0.286,
-     "downloads": 10532,
+     "similarity": 0.284,
+     "downloads": 10543,
      "url": "https://obsidian.md/plugins?id=writing"
     },
     {
      "id": "novelr",
      "name": "Novelr",
-     "similarity": 0.279,
-     "downloads": 421,
+     "similarity": 0.278,
+     "downloads": 434,
      "url": "https://obsidian.md/plugins?id=novelr"
     }
    ],
@@ -282,15 +282,15 @@
    "title": "Obsidian Run in Portable Mode?",
    "keywords": [
     "portable",
-    "running",
+    "run",
     "mode"
    ],
    "requests": 1,
    "likes": 323,
-   "views": 98767,
+   "views": 99029,
    "status": "likely-gap",
-   "coverage": 0.303,
-   "rank": 127.7,
+   "coverage": 0.304,
+   "rank": 127,
    "appLevel": true,
    "firstRequested": "2020-06-01",
    "lastActive": "2026-02-24",
@@ -298,36 +298,36 @@
     {
      "id": "power-mode",
      "name": "POWER MODE",
-     "similarity": 0.303,
-     "downloads": 3896,
+     "similarity": 0.304,
+     "downloads": 3915,
      "url": "https://obsidian.md/plugins?id=power-mode"
     },
     {
      "id": "private-mode",
      "name": "Private Mode",
-     "similarity": 0.297,
-     "downloads": 2366,
+     "similarity": 0.299,
+     "downloads": 2383,
      "url": "https://obsidian.md/plugins?id=private-mode"
     },
     {
      "id": "run",
      "name": "Run",
-     "similarity": 0.282,
-     "downloads": 4602,
+     "similarity": 0.28,
+     "downloads": 4768,
      "url": "https://obsidian.md/plugins?id=run"
     },
     {
      "id": "frontmatter-viewmode",
      "name": "Set View Mode per Note",
-     "similarity": 0.271,
-     "downloads": 3510,
+     "similarity": 0.272,
+     "downloads": 3560,
      "url": "https://obsidian.md/plugins?id=frontmatter-viewmode"
     },
     {
      "id": "just-simple-excalidraw",
      "name": "Just Simple Excalidraw",
-     "similarity": 0.267,
-     "downloads": 2997,
+     "similarity": 0.266,
+     "downloads": 3082,
      "url": "https://obsidian.md/plugins?id=just-simple-excalidraw"
     }
    ],
@@ -350,11 +350,11 @@
     "properties"
    ],
    "requests": 7,
-   "likes": 1374,
-   "views": 297720,
+   "likes": 1376,
+   "views": 298660,
    "status": "partly-covered",
-   "coverage": 0.462,
-   "rank": 105,
+   "coverage": 0.463,
+   "rank": 102.3,
    "appLevel": true,
    "firstRequested": "2020-06-17",
    "lastActive": "2026-10-25",
@@ -363,35 +363,35 @@
      "id": "obsidian-wordpress",
      "name": "WordPress",
      "similarity": 0.964,
-     "downloads": 20977,
+     "downloads": 20993,
      "url": "https://obsidian.md/plugins?id=obsidian-wordpress"
     },
     {
      "id": "publish-to-wordpress",
      "name": "Publish to WordPress",
-     "similarity": 0.782,
-     "downloads": 692,
+     "similarity": 0.784,
+     "downloads": 708,
      "url": "https://obsidian.md/plugins?id=publish-to-wordpress"
     },
     {
      "id": "github-publish",
      "name": "GitHub Publish",
-     "similarity": 0.578,
-     "downloads": 894,
+     "similarity": 0.581,
+     "downloads": 907,
      "url": "https://obsidian.md/plugins?id=github-publish"
     },
     {
      "id": "wordpress-publisher-pro",
      "name": "WordPress Publisher",
-     "similarity": 0.566,
-     "downloads": 78,
+     "similarity": 0.568,
+     "downloads": 84,
      "url": "https://obsidian.md/plugins?id=wordpress-publisher-pro"
     },
     {
      "id": "publish-status",
      "name": "Publish Status",
-     "similarity": 0.548,
-     "downloads": 126,
+     "similarity": 0.549,
+     "downloads": 130,
      "url": "https://obsidian.md/plugins?id=publish-status"
     }
    ],
@@ -399,7 +399,7 @@
     {
      "title": "Obsidian for web",
      "url": "https://forum.obsidian.md/t/obsidian-for-web/2049",
-     "likes": 959,
+     "likes": 961,
      "created": "2020-06-17"
     },
     {
@@ -439,10 +439,10 @@
    ],
    "requests": 1,
    "likes": 349,
-   "views": 27591,
+   "views": 27897,
    "status": "partly-covered",
-   "coverage": 0.366,
-   "rank": 93.8,
+   "coverage": 0.367,
+   "rank": 93.1,
    "appLevel": false,
    "firstRequested": "2023-01-11",
    "lastActive": "2026-08-05",
@@ -450,37 +450,37 @@
     {
      "id": "file-ignore",
      "name": "File Ignore",
-     "similarity": 0.366,
-     "downloads": 4882,
+     "similarity": 0.367,
+     "downloads": 4944,
      "url": "https://obsidian.md/plugins?id=file-ignore"
     },
     {
      "id": "obsidian-link-indexer",
      "name": "Link indexer",
      "similarity": 0.302,
-     "downloads": 9187,
+     "downloads": 9227,
      "url": "https://obsidian.md/plugins?id=obsidian-link-indexer"
     },
     {
      "id": "concept-indexer",
      "name": "Concept Indexer",
      "similarity": 0.279,
-     "downloads": 146,
+     "downloads": 159,
      "url": "https://obsidian.md/plugins?id=concept-indexer"
-    },
-    {
-     "id": "scripture-indexer",
-     "name": "Scripture Indexer",
-     "similarity": 0.272,
-     "downloads": 812,
-     "url": "https://obsidian.md/plugins?id=scripture-indexer"
     },
     {
      "id": "ignore",
      "name": "Ignore",
-     "similarity": 0.271,
-     "downloads": 1528,
+     "similarity": 0.272,
+     "downloads": 1581,
      "url": "https://obsidian.md/plugins?id=ignore"
+    },
+    {
+     "id": "scripture-indexer",
+     "name": "Scripture Indexer",
+     "similarity": 0.271,
+     "downloads": 824,
+     "url": "https://obsidian.md/plugins?id=scripture-indexer"
     }
    ],
    "evidence": [
@@ -489,6 +489,70 @@
      "url": "https://forum.obsidian.md/t/ignore-exclude-completely-files-or-a-folder-from-all-obsidian-indexers-and-parsers/52025",
      "likes": 349,
      "created": "2023-01-11"
+    }
+   ]
+  },
+  {
+   "id": "gap-14230",
+   "title": "Disable auto-save or change frequency",
+   "keywords": [
+    "frequency",
+    "disable",
+    "change",
+    "save"
+   ],
+   "requests": 1,
+   "likes": 463,
+   "views": 29403,
+   "status": "partly-covered",
+   "coverage": 0.4,
+   "rank": 92.8,
+   "appLevel": false,
+   "firstRequested": "2021-03-08",
+   "lastActive": "2026-07-31",
+   "closestPlugins": [
+    {
+     "id": "disable-tabs",
+     "name": "Disable Tabs",
+     "similarity": 0.4,
+     "downloads": 7100,
+     "url": "https://obsidian.md/plugins?id=disable-tabs"
+    },
+    {
+     "id": "sync-auto-save",
+     "name": "sync-auto-save",
+     "similarity": 0.319,
+     "downloads": 141,
+     "url": "https://obsidian.md/plugins?id=sync-auto-save"
+    },
+    {
+     "id": "shopping-list-frequency",
+     "name": "Shopping List Frequency",
+     "similarity": 0.313,
+     "downloads": 14,
+     "url": "https://obsidian.md/plugins?id=shopping-list-frequency"
+    },
+    {
+     "id": "custom-save",
+     "name": "Custom save",
+     "similarity": 0.244,
+     "downloads": 3940,
+     "url": "https://obsidian.md/plugins?id=custom-save"
+    },
+    {
+     "id": "note-promixity",
+     "name": "Lookalike",
+     "similarity": 0.227,
+     "downloads": 2492,
+     "url": "https://obsidian.md/plugins?id=note-promixity"
+    }
+   ],
+   "evidence": [
+    {
+     "title": "Disable auto-save or change frequency",
+     "url": "https://forum.obsidian.md/t/disable-auto-save-or-change-frequency/14230",
+     "likes": 463,
+     "created": "2021-03-08"
     }
    ]
   },
@@ -503,7 +567,7 @@
    ],
    "requests": 1,
    "likes": 203,
-   "views": 7234,
+   "views": 7261,
    "status": "likely-gap",
    "coverage": 0.276,
    "rank": 91.4,
@@ -515,35 +579,35 @@
      "id": "custom-counter",
      "name": "Custom Counter",
      "similarity": 0.276,
-     "downloads": 197,
+     "downloads": 211,
      "url": "https://obsidian.md/plugins?id=custom-counter"
     },
     {
      "id": "header-counter",
      "name": "Header Counter",
-     "similarity": 0.245,
-     "downloads": 882,
+     "similarity": 0.246,
+     "downloads": 887,
      "url": "https://obsidian.md/plugins?id=header-counter"
     },
     {
      "id": "headings-indicator",
      "name": "Headings Indicator",
-     "similarity": 0.24,
-     "downloads": 537,
+     "similarity": 0.239,
+     "downloads": 544,
      "url": "https://obsidian.md/plugins?id=headings-indicator"
     },
     {
      "id": "reading-markers",
      "name": "Reading Markers",
-     "similarity": 0.215,
-     "downloads": 181,
+     "similarity": 0.216,
+     "downloads": 185,
      "url": "https://obsidian.md/plugins?id=reading-markers"
     },
     {
      "id": "word-counter-session",
      "name": "Word Counter Session",
-     "similarity": 0.197,
-     "downloads": 532,
+     "similarity": 0.198,
+     "downloads": 537,
      "url": "https://obsidian.md/plugins?id=word-counter-session"
     }
    ],
@@ -567,10 +631,10 @@
    ],
    "requests": 2,
    "likes": 409,
-   "views": 23394,
+   "views": 23501,
    "status": "partly-covered",
-   "coverage": 0.391,
-   "rank": 89.6,
+   "coverage": 0.39,
+   "rank": 90.4,
    "appLevel": true,
    "firstRequested": "2020-05-21",
    "lastActive": "2026-11-15",
@@ -579,35 +643,35 @@
      "id": "outline-plus",
      "name": "Outline++",
      "similarity": 0.439,
-     "downloads": 3799,
+     "downloads": 3814,
      "url": "https://obsidian.md/plugins?id=outline-plus"
     },
     {
      "id": "default-query-in-backlink",
      "name": "Default query in backlinks",
-     "similarity": 0.364,
-     "downloads": 5765,
+     "similarity": 0.363,
+     "downloads": 5812,
      "url": "https://obsidian.md/plugins?id=default-query-in-backlink"
     },
     {
      "id": "outline-math",
      "name": "Outline Math",
-     "similarity": 0.361,
-     "downloads": 74,
+     "similarity": 0.362,
+     "downloads": 81,
      "url": "https://obsidian.md/plugins?id=outline-math"
     },
     {
      "id": "jsonpath-vault-query",
      "name": "Local JSON Queries",
-     "similarity": 0.36,
-     "downloads": 86,
+     "similarity": 0.361,
+     "downloads": 142,
      "url": "https://obsidian.md/plugins?id=jsonpath-vault-query"
     },
     {
      "id": "searchpp",
      "name": "Search++",
      "similarity": 0.336,
-     "downloads": 8661,
+     "downloads": 8813,
      "url": "https://obsidian.md/plugins?id=searchpp"
     }
    ],
@@ -637,47 +701,47 @@
    ],
    "requests": 2,
    "likes": 718,
-   "views": 56164,
+   "views": 56258,
    "status": "partly-covered",
-   "coverage": 0.438,
-   "rank": 89.3,
+   "coverage": 0.439,
+   "rank": 87.8,
    "appLevel": false,
    "firstRequested": "2020-05-28",
-   "lastActive": "2026-03-14",
+   "lastActive": "2026-12-04",
    "closestPlugins": [
     {
      "id": "tab-title-from-file-title",
      "name": "Tab Title from H1 File Title",
-     "similarity": 0.446,
-     "downloads": 1311,
+     "similarity": 0.445,
+     "downloads": 1316,
      "url": "https://obsidian.md/plugins?id=tab-title-from-file-title"
     },
     {
      "id": "title-sync",
      "name": "Title Sync",
-     "similarity": 0.438,
-     "downloads": 481,
+     "similarity": 0.439,
+     "downloads": 489,
      "url": "https://obsidian.md/plugins?id=title-sync"
     },
     {
      "id": "property-over-file-name",
      "name": "Property Over File Name",
-     "similarity": 0.382,
-     "downloads": 10755,
+     "similarity": 0.379,
+     "downloads": 10793,
      "url": "https://obsidian.md/plugins?id=property-over-file-name"
     },
     {
      "id": "vault-name",
      "name": "Vault Name",
-     "similarity": 0.344,
-     "downloads": 3260,
+     "similarity": 0.341,
+     "downloads": 3287,
      "url": "https://obsidian.md/plugins?id=vault-name"
     },
     {
      "id": "yaml-properties",
      "name": "YAML Properties",
-     "similarity": 0.337,
-     "downloads": 4264,
+     "similarity": 0.336,
+     "downloads": 4293,
      "url": "https://obsidian.md/plugins?id=yaml-properties"
     }
    ],
@@ -697,70 +761,6 @@
    ]
   },
   {
-   "id": "gap-14230",
-   "title": "Disable auto-save or change frequency",
-   "keywords": [
-    "frequency",
-    "disable",
-    "change",
-    "save"
-   ],
-   "requests": 1,
-   "likes": 463,
-   "views": 29227,
-   "status": "partly-covered",
-   "coverage": 0.406,
-   "rank": 87.2,
-   "appLevel": false,
-   "firstRequested": "2021-03-08",
-   "lastActive": "2026-07-31",
-   "closestPlugins": [
-    {
-     "id": "word-frequency",
-     "name": "Word Frequency",
-     "similarity": 0.406,
-     "downloads": 3277,
-     "url": "https://obsidian.md/plugins?id=word-frequency"
-    },
-    {
-     "id": "disable-tabs",
-     "name": "Disable Tabs",
-     "similarity": 0.395,
-     "downloads": 6900,
-     "url": "https://obsidian.md/plugins?id=disable-tabs"
-    },
-    {
-     "id": "sync-auto-save",
-     "name": "sync-auto-save",
-     "similarity": 0.321,
-     "downloads": 132,
-     "url": "https://obsidian.md/plugins?id=sync-auto-save"
-    },
-    {
-     "id": "custom-save",
-     "name": "Custom save",
-     "similarity": 0.247,
-     "downloads": 3936,
-     "url": "https://obsidian.md/plugins?id=custom-save"
-    },
-    {
-     "id": "note-promixity",
-     "name": "Lookalike",
-     "similarity": 0.226,
-     "downloads": 2429,
-     "url": "https://obsidian.md/plugins?id=note-promixity"
-    }
-   ],
-   "evidence": [
-    {
-     "title": "Disable auto-save or change frequency",
-     "url": "https://forum.obsidian.md/t/disable-auto-save-or-change-frequency/14230",
-     "likes": 463,
-     "created": "2021-03-08"
-    }
-   ]
-  },
-  {
    "id": "gap-31955",
    "title": "Hepta as a Plugin",
    "keywords": [
@@ -768,7 +768,7 @@
    ],
    "requests": 1,
    "likes": 83,
-   "views": 10794,
+   "views": 10804,
    "status": "likely-gap",
    "coverage": 0,
    "rank": 84,
@@ -792,11 +792,11 @@
     "dialog",
     "extra",
     "modified",
-    "rename"
+    "headers"
    ],
    "requests": 1,
    "likes": 352,
-   "views": 13138,
+   "views": 13252,
    "status": "partly-covered",
    "coverage": 0.384,
    "rank": 81.9,
@@ -808,35 +808,35 @@
      "id": "heading-link-sync",
      "name": "Heading Link Sync",
      "similarity": 0.384,
-     "downloads": 341,
+     "downloads": 479,
      "url": "https://obsidian.md/plugins?id=heading-link-sync"
     },
     {
      "id": "frontmatter-modified-date",
      "name": "Update modified date",
      "similarity": 0.357,
-     "downloads": 62027,
+     "downloads": 62462,
      "url": "https://obsidian.md/plugins?id=frontmatter-modified-date"
     },
     {
      "id": "bases-rename-sync",
      "name": "Bases Rename Sync",
-     "similarity": 0.276,
-     "downloads": 36,
+     "similarity": 0.277,
+     "downloads": 39,
      "url": "https://obsidian.md/plugins?id=bases-rename-sync"
     },
     {
      "id": "obsidian-copy-block-link",
      "name": "Copy Block Link",
      "similarity": 0.258,
-     "downloads": 73249,
+     "downloads": 73548,
      "url": "https://obsidian.md/plugins?id=obsidian-copy-block-link"
     },
     {
      "id": "obsidian-list-modified",
      "name": "List Modified",
      "similarity": 0.241,
-     "downloads": 16156,
+     "downloads": 16190,
      "url": "https://obsidian.md/plugins?id=obsidian-list-modified"
     }
    ],
@@ -855,52 +855,52 @@
    "keywords": [
     "cltr",
     "non",
-    "existing",
-    "default"
+    "default",
+    "existing"
    ],
    "requests": 1,
-   "likes": 364,
-   "views": 22215,
+   "likes": 370,
+   "views": 22316,
    "status": "partly-covered",
-   "coverage": 0.391,
-   "rank": 79.6,
+   "coverage": 0.39,
+   "rank": 81.6,
    "appLevel": false,
    "firstRequested": "2020-12-22",
-   "lastActive": "2026-10-01",
+   "lastActive": "2026-12-02",
    "closestPlugins": [
     {
      "id": "default-template",
      "name": "Default Template",
-     "similarity": 0.391,
-     "downloads": 10204,
+     "similarity": 0.39,
+     "downloads": 10578,
      "url": "https://obsidian.md/plugins?id=default-template"
     },
     {
      "id": "new-note-fixer",
      "name": "New Note Fixer",
-     "similarity": 0.34,
-     "downloads": 6831,
+     "similarity": 0.339,
+     "downloads": 6887,
      "url": "https://obsidian.md/plugins?id=new-note-fixer"
     },
     {
      "id": "default-view-mode",
      "name": "Default View Mode",
-     "similarity": 0.255,
-     "downloads": 1931,
+     "similarity": 0.254,
+     "downloads": 1940,
      "url": "https://obsidian.md/plugins?id=default-view-mode"
     },
     {
      "id": "template-by-note-name",
      "name": "Template by Note Name",
-     "similarity": 0.253,
-     "downloads": 1437,
+     "similarity": 0.252,
+     "downloads": 1442,
      "url": "https://obsidian.md/plugins?id=template-by-note-name"
     },
     {
      "id": "template-folder",
      "name": "Template Folder",
-     "similarity": 0.244,
-     "downloads": 1374,
+     "similarity": 0.243,
+     "downloads": 1384,
      "url": "https://obsidian.md/plugins?id=template-folder"
     }
    ],
@@ -908,7 +908,7 @@
     {
      "title": "Default template for new note (cltr-n, click to non-existing note)",
      "url": "https://forum.obsidian.md/t/default-template-for-new-note-cltr-n-click-to-non-existing-note/10332",
-     "likes": 364,
+     "likes": 370,
      "created": "2020-12-22"
     }
    ]
@@ -924,10 +924,10 @@
    ],
    "requests": 1,
    "likes": 136,
-   "views": 18365,
+   "views": 18420,
    "status": "likely-gap",
-   "coverage": 0.224,
-   "rank": 75.6,
+   "coverage": 0.228,
+   "rank": 74.5,
    "appLevel": true,
    "firstRequested": "2020-08-29",
    "lastActive": "2024-08-23",
@@ -935,37 +935,37 @@
     {
      "id": "just-calendar",
      "name": "Just Calendar",
-     "similarity": 0.224,
-     "downloads": 1555,
+     "similarity": 0.228,
+     "downloads": 1562,
      "url": "https://obsidian.md/plugins?id=just-calendar"
     },
     {
      "id": "core-habits",
      "name": "Core Habits",
-     "similarity": 0.204,
-     "downloads": 4148,
+     "similarity": 0.207,
+     "downloads": 4206,
      "url": "https://obsidian.md/plugins?id=core-habits"
-    },
-    {
-     "id": "obsidian-core-search-assistant-plugin",
-     "name": "Core Search Assistant",
-     "similarity": 0.198,
-     "downloads": 37826,
-     "url": "https://obsidian.md/plugins?id=obsidian-core-search-assistant-plugin"
     },
     {
      "id": "github-copilot",
      "name": "GitHub Copilot",
-     "similarity": 0.194,
-     "downloads": 48928,
+     "similarity": 0.196,
+     "downloads": 49150,
      "url": "https://obsidian.md/plugins?id=github-copilot"
     },
     {
      "id": "line-multi-selector",
      "name": "line-multi-selector",
      "similarity": 0.176,
-     "downloads": 721,
+     "downloads": 727,
      "url": "https://obsidian.md/plugins?id=line-multi-selector"
+    },
+    {
+     "id": "better-file-properties-view",
+     "name": "Better File Properties View",
+     "similarity": 0.176,
+     "downloads": 1170,
+     "url": "https://obsidian.md/plugins?id=better-file-properties-view"
     }
    ],
    "evidence": [
@@ -986,10 +986,10 @@
    ],
    "requests": 1,
    "likes": 151,
-   "views": 36178,
+   "views": 36215,
    "status": "likely-gap",
-   "coverage": 0.257,
-   "rank": 73.9,
+   "coverage": 0.26,
+   "rank": 73,
    "appLevel": false,
    "firstRequested": "2021-05-31",
    "lastActive": "2023-11-28",
@@ -997,37 +997,37 @@
     {
      "id": "smart-chatgpt",
      "name": "Smart Chat",
-     "similarity": 0.257,
-     "downloads": 49893,
+     "similarity": 0.26,
+     "downloads": 50312,
      "url": "https://obsidian.md/plugins?id=smart-chatgpt"
     },
     {
      "id": "simple-microsoft-todo",
      "name": "Simple Microsoft To Do",
-     "similarity": 0.228,
-     "downloads": 3159,
+     "similarity": 0.23,
+     "downloads": 3192,
      "url": "https://obsidian.md/plugins?id=simple-microsoft-todo"
     },
     {
      "id": "terminal",
      "name": "Terminal",
-     "similarity": 0.213,
-     "downloads": 491339,
+     "similarity": 0.215,
+     "downloads": 499455,
      "url": "https://obsidian.md/plugins?id=terminal"
+    },
+    {
+     "id": "ai-actions",
+     "name": "AI Actions",
+     "similarity": 0.209,
+     "downloads": 887,
+     "url": "https://obsidian.md/plugins?id=ai-actions"
     },
     {
      "id": "obsidian-git",
      "name": "Git",
-     "similarity": 0.206,
-     "downloads": 3540486,
+     "similarity": 0.209,
+     "downloads": 3577709,
      "url": "https://obsidian.md/plugins?id=obsidian-git"
-    },
-    {
-     "id": "todoist-text",
-     "name": "Todoist Text",
-     "similarity": 0.2,
-     "downloads": 18853,
-     "url": "https://obsidian.md/plugins?id=todoist-text"
     }
    ],
    "evidence": [
@@ -1050,10 +1050,10 @@
    ],
    "requests": 1,
    "likes": 432,
-   "views": 19343,
+   "views": 19404,
    "status": "partly-covered",
-   "coverage": 0.416,
-   "rank": 72.7,
+   "coverage": 0.417,
+   "rank": 71.9,
    "appLevel": false,
    "firstRequested": "2023-07-26",
    "lastActive": "2026-11-03",
@@ -1061,36 +1061,36 @@
     {
      "id": "property-values-browser",
      "name": "Property Values Browser",
-     "similarity": 0.416,
-     "downloads": 1419,
+     "similarity": 0.417,
+     "downloads": 1498,
      "url": "https://obsidian.md/plugins?id=property-values-browser"
     },
     {
      "id": "tag-wrangler",
      "name": "Tag Wrangler",
-     "similarity": 0.404,
-     "downloads": 1169725,
+     "similarity": 0.406,
+     "downloads": 1176229,
      "url": "https://obsidian.md/plugins?id=tag-wrangler"
     },
     {
      "id": "property-over-file-name",
      "name": "Property Over File Name",
-     "similarity": 0.401,
-     "downloads": 10755,
+     "similarity": 0.4,
+     "downloads": 10793,
      "url": "https://obsidian.md/plugins?id=property-over-file-name"
     },
     {
      "id": "better-file-properties-view",
      "name": "Better File Properties View",
-     "similarity": 0.396,
-     "downloads": 1160,
+     "similarity": 0.392,
+     "downloads": 1170,
      "url": "https://obsidian.md/plugins?id=better-file-properties-view"
     },
     {
      "id": "property-order",
      "name": "Property Order",
-     "similarity": 0.388,
-     "downloads": 3142,
+     "similarity": 0.387,
+     "downloads": 3250,
      "url": "https://obsidian.md/plugins?id=property-order"
     }
    ],
@@ -1109,15 +1109,15 @@
    "keywords": [
     "hook",
     "compatibility",
-    "mac",
-    "productivity"
+    "productivity",
+    "mac"
    ],
    "requests": 1,
    "likes": 210,
-   "views": 13956,
+   "views": 14034,
    "status": "likely-gap",
-   "coverage": 0.33,
-   "rank": 71.7,
+   "coverage": 0.332,
+   "rank": 70.9,
    "appLevel": true,
    "firstRequested": "2020-06-17",
    "lastActive": "2021-09-28",
@@ -1125,37 +1125,37 @@
     {
      "id": "personal-os",
      "name": "Personal OS",
-     "similarity": 0.33,
-     "downloads": 3123,
+     "similarity": 0.332,
+     "downloads": 3289,
      "url": "https://obsidian.md/plugins?id=personal-os"
     },
     {
      "id": "canvas-card-hook",
      "name": "Canvas Card Hook",
-     "similarity": 0.272,
-     "downloads": 125,
+     "similarity": 0.275,
+     "downloads": 175,
      "url": "https://obsidian.md/plugins?id=canvas-card-hook"
     },
     {
      "id": "content-os",
      "name": "Content OS",
-     "similarity": 0.244,
-     "downloads": 386,
+     "similarity": 0.247,
+     "downloads": 391,
      "url": "https://obsidian.md/plugins?id=content-os"
-    },
-    {
-     "id": "mac-now-playing",
-     "name": "Mac Now Playing",
-     "similarity": 0.239,
-     "downloads": 489,
-     "url": "https://obsidian.md/plugins?id=mac-now-playing"
     },
     {
      "id": "one-way-backlinks",
      "name": "One-way Backlinks",
-     "similarity": 0.237,
-     "downloads": 52,
+     "similarity": 0.238,
+     "downloads": 117,
      "url": "https://obsidian.md/plugins?id=one-way-backlinks"
+    },
+    {
+     "id": "mac-now-playing",
+     "name": "Mac Now Playing",
+     "similarity": 0.234,
+     "downloads": 494,
+     "url": "https://obsidian.md/plugins?id=mac-now-playing"
     }
    ],
    "evidence": [
@@ -1178,10 +1178,10 @@
    ],
    "requests": 3,
    "likes": 202,
-   "views": 24994,
+   "views": 25115,
    "status": "likely-gap",
-   "coverage": 0.331,
-   "rank": 69.3,
+   "coverage": 0.333,
+   "rank": 68.5,
    "appLevel": false,
    "firstRequested": "2020-09-19",
    "lastActive": "2026-11-10",
@@ -1189,36 +1189,36 @@
     {
      "id": "autolink",
      "name": "Autolink",
-     "similarity": 0.387,
-     "downloads": 5270,
+     "similarity": 0.388,
+     "downloads": 5473,
      "url": "https://obsidian.md/plugins?id=autolink"
-    },
-    {
-     "id": "clip-link",
-     "name": "Clip Link",
-     "similarity": 0.336,
-     "downloads": 984,
-     "url": "https://obsidian.md/plugins?id=clip-link"
     },
     {
      "id": "url-display",
      "name": "URL Display",
-     "similarity": 0.334,
-     "downloads": 5350,
+     "similarity": 0.337,
+     "downloads": 5370,
      "url": "https://obsidian.md/plugins?id=url-display"
     },
     {
      "id": "heading-autolink",
      "name": "Heading Autolink",
-     "similarity": 0.332,
-     "downloads": 2464,
+     "similarity": 0.334,
+     "downloads": 2477,
      "url": "https://obsidian.md/plugins?id=heading-autolink"
+    },
+    {
+     "id": "clip-link",
+     "name": "Clip Link",
+     "similarity": 0.333,
+     "downloads": 990,
+     "url": "https://obsidian.md/plugins?id=clip-link"
     },
     {
      "id": "publish-url",
      "name": "Publish url",
-     "similarity": 0.327,
-     "downloads": 3327,
+     "similarity": 0.33,
+     "downloads": 3330,
      "url": "https://obsidian.md/plugins?id=publish-url"
     }
    ],
@@ -1252,48 +1252,48 @@
    ],
    "requests": 1,
    "likes": 174,
-   "views": 12231,
+   "views": 12274,
    "status": "likely-gap",
-   "coverage": 0.311,
-   "rank": 66.2,
+   "coverage": 0.322,
+   "rank": 62.3,
    "appLevel": false,
    "firstRequested": "2020-05-21",
    "lastActive": "2024-03-27",
    "closestPlugins": [
     {
+     "id": "hue-md",
+     "name": "Hue MD",
+     "similarity": 0.322,
+     "downloads": 20,
+     "url": "https://obsidian.md/plugins?id=hue-md"
+    },
+    {
      "id": "lowlight",
      "name": "Lowlight",
-     "similarity": 0.311,
-     "downloads": 361,
+     "similarity": 0.307,
+     "downloads": 367,
      "url": "https://obsidian.md/plugins?id=lowlight"
     },
     {
      "id": "inline-icons",
      "name": "Inline Icons",
-     "similarity": 0.281,
-     "downloads": 699,
+     "similarity": 0.278,
+     "downloads": 759,
      "url": "https://obsidian.md/plugins?id=inline-icons"
-    },
-    {
-     "id": "inkwell",
-     "name": "Inkwell",
-     "similarity": 0.274,
-     "downloads": 200,
-     "url": "https://obsidian.md/plugins?id=inkwell"
     },
     {
      "id": "copy-document-as-html",
      "name": "Copy document as HTML",
-     "similarity": 0.269,
-     "downloads": 43783,
+     "similarity": 0.272,
+     "downloads": 43939,
      "url": "https://obsidian.md/plugins?id=copy-document-as-html"
     },
     {
-     "id": "dayspann",
-     "name": "dayspann",
-     "similarity": 0.267,
-     "downloads": 156,
-     "url": "https://obsidian.md/plugins?id=dayspann"
+     "id": "inkwell",
+     "name": "Inkwell",
+     "similarity": 0.271,
+     "downloads": 251,
+     "url": "https://obsidian.md/plugins?id=inkwell"
     }
    ],
    "evidence": [
@@ -1316,7 +1316,7 @@
    ],
    "requests": 1,
    "likes": 292,
-   "views": 8572,
+   "views": 8599,
    "status": "partly-covered",
    "coverage": 0.404,
    "rank": 56.3,
@@ -1328,35 +1328,35 @@
      "id": "advanced-search-ui",
      "name": "Advanced Search UI",
      "similarity": 0.404,
-     "downloads": 5710,
+     "downloads": 5755,
      "url": "https://obsidian.md/plugins?id=advanced-search-ui"
     },
     {
      "id": "query-json",
      "name": "Query JSON",
      "similarity": 0.319,
-     "downloads": 5614,
+     "downloads": 5625,
      "url": "https://obsidian.md/plugins?id=query-json"
     },
     {
      "id": "cjk-cross-search",
      "name": "CJK Cross-Script Search",
-     "similarity": 0.313,
-     "downloads": 166,
+     "similarity": 0.312,
+     "downloads": 169,
      "url": "https://obsidian.md/plugins?id=cjk-cross-search"
     },
     {
      "id": "query-control",
      "name": "Query Control",
      "similarity": 0.295,
-     "downloads": 2081,
+     "downloads": 2449,
      "url": "https://obsidian.md/plugins?id=query-control"
     },
     {
      "id": "get-my-scripts-and-templates",
      "name": "Get My Scripts and Templates",
-     "similarity": 0.29,
-     "downloads": 37,
+     "similarity": 0.291,
+     "downloads": 46,
      "url": "https://obsidian.md/plugins?id=get-my-scripts-and-templates"
     }
    ],
@@ -1380,10 +1380,10 @@
    ],
    "requests": 1,
    "likes": 168,
-   "views": 5438,
+   "views": 5530,
    "status": "likely-gap",
-   "coverage": 0.343,
-   "rank": 53.1,
+   "coverage": 0.345,
+   "rank": 52.4,
    "appLevel": false,
    "firstRequested": "2024-06-09",
    "lastActive": "2025-02-07",
@@ -1391,36 +1391,36 @@
     {
      "id": "create-folder-at-note-location",
      "name": "Create Folder at Note Location",
-     "similarity": 0.343,
-     "downloads": 584,
+     "similarity": 0.345,
+     "downloads": 601,
      "url": "https://obsidian.md/plugins?id=create-folder-at-note-location"
     },
     {
      "id": "doing",
      "name": "doing",
-     "similarity": 0.328,
-     "downloads": 1968,
+     "similarity": 0.327,
+     "downloads": 1972,
      "url": "https://obsidian.md/plugins?id=doing"
     },
     {
      "id": "obsidian-cursor-location-plugin",
      "name": "Cursor Location",
-     "similarity": 0.319,
-     "downloads": 12122,
+     "similarity": 0.32,
+     "downloads": 12172,
      "url": "https://obsidian.md/plugins?id=obsidian-cursor-location-plugin"
     },
     {
      "id": "link-opening-restore",
      "name": "Link Opening Restore",
-     "similarity": 0.296,
-     "downloads": 1844,
+     "similarity": 0.297,
+     "downloads": 1849,
      "url": "https://obsidian.md/plugins?id=link-opening-restore"
     },
     {
      "id": "new-note-button",
      "name": "New Note Button",
-     "similarity": 0.288,
-     "downloads": 97,
+     "similarity": 0.287,
+     "downloads": 101,
      "url": "https://obsidian.md/plugins?id=new-note-button"
     }
    ],
@@ -1437,14 +1437,14 @@
    "id": "gap-55628",
    "title": "Timeline: The powerful idea of temporal representation in obsidian",
    "keywords": [
-    "temporal",
     "representation",
+    "temporal",
     "powerful",
     "timeline"
    ],
    "requests": 1,
    "likes": 98,
-   "views": 43604,
+   "views": 43659,
    "status": "likely-gap",
    "coverage": 0.253,
    "rank": 48.9,
@@ -1456,35 +1456,35 @@
      "id": "obsidian-timeline",
      "name": "Timeline",
      "similarity": 0.253,
-     "downloads": 97515,
+     "downloads": 97830,
      "url": "https://obsidian.md/plugins?id=obsidian-timeline"
     },
     {
      "id": "markdown-timeline",
      "name": "Markdown Timeline",
      "similarity": 0.243,
-     "downloads": 4411,
+     "downloads": 4418,
      "url": "https://obsidian.md/plugins?id=markdown-timeline"
     },
     {
      "id": "tasks-timeline",
      "name": "Tasks Timeline",
      "similarity": 0.243,
-     "downloads": 2461,
+     "downloads": 2484,
      "url": "https://obsidian.md/plugins?id=tasks-timeline"
     },
     {
      "id": "interactive-timeline",
      "name": "Interactive Timeline",
      "similarity": 0.239,
-     "downloads": 715,
+     "downloads": 720,
      "url": "https://obsidian.md/plugins?id=interactive-timeline"
     },
     {
      "id": "zettelkasten-outliner",
      "name": "Zettelkasten Outliner",
-     "similarity": 0.235,
-     "downloads": 5030,
+     "similarity": 0.237,
+     "downloads": 5051,
      "url": "https://obsidian.md/plugins?id=zettelkasten-outliner"
     }
    ],
@@ -1504,51 +1504,51 @@
     "ios",
     "system",
     "explorer",
-    "show"
+    "access"
    ],
    "requests": 2,
    "likes": 164,
-   "views": 36768,
+   "views": 36951,
    "status": "partly-covered",
-   "coverage": 0.353,
-   "rank": 48.8,
+   "coverage": 0.354,
+   "rank": 48.5,
    "appLevel": true,
    "firstRequested": "2021-12-08",
-   "lastActive": "2026-08-29",
+   "lastActive": "2026-12-07",
    "closestPlugins": [
     {
      "id": "headings-in-explorer",
      "name": "Headings in Explorer",
-     "similarity": 0.391,
-     "downloads": 2691,
+     "similarity": 0.394,
+     "downloads": 2801,
      "url": "https://obsidian.md/plugins?id=headings-in-explorer"
     },
     {
      "id": "quick-access-dashboard",
      "name": "Quick Access Dashboard",
-     "similarity": 0.352,
-     "downloads": 442,
+     "similarity": 0.354,
+     "downloads": 462,
      "url": "https://obsidian.md/plugins?id=quick-access-dashboard"
     },
     {
      "id": "file-explorer-markdown-titles",
      "name": "File Explorer Markdown Titles",
-     "similarity": 0.336,
-     "downloads": 7630,
+     "similarity": 0.338,
+     "downloads": 7640,
      "url": "https://obsidian.md/plugins?id=file-explorer-markdown-titles"
     },
     {
      "id": "ios-tts",
      "name": "Full Document View for iOS TTS",
      "similarity": 0.322,
-     "downloads": 209,
+     "downloads": 223,
      "url": "https://obsidian.md/plugins?id=ios-tts"
     },
     {
      "id": "file-explorer-timestamps",
      "name": "File explorer timestamps",
-     "similarity": 0.297,
-     "downloads": 74,
+     "similarity": 0.299,
+     "downloads": 92,
      "url": "https://obsidian.md/plugins?id=file-explorer-timestamps"
     }
    ],
@@ -1578,10 +1578,10 @@
    ],
    "requests": 1,
    "likes": 157,
-   "views": 17980,
+   "views": 18013,
    "status": "partly-covered",
-   "coverage": 0.356,
-   "rank": 45.5,
+   "coverage": 0.354,
+   "rank": 46.1,
    "appLevel": false,
    "firstRequested": "2021-04-12",
    "lastActive": "2024-12-13",
@@ -1589,36 +1589,36 @@
     {
      "id": "external-file-embed-and-link",
      "name": "External File Embed and Link",
-     "similarity": 0.356,
-     "downloads": 10824,
+     "similarity": 0.354,
+     "downloads": 11035,
      "url": "https://obsidian.md/plugins?id=external-file-embed-and-link"
     },
     {
      "id": "pathlinker",
      "name": "External File Linker",
-     "similarity": 0.307,
-     "downloads": 5880,
+     "similarity": 0.306,
+     "downloads": 6023,
      "url": "https://obsidian.md/plugins?id=pathlinker"
     },
     {
      "id": "linker",
      "name": "Linker",
-     "similarity": 0.284,
-     "downloads": 69,
+     "similarity": 0.281,
+     "downloads": 238,
      "url": "https://obsidian.md/plugins?id=linker"
     },
     {
      "id": "external-vault",
      "name": "External Vault",
-     "similarity": 0.283,
-     "downloads": 151,
+     "similarity": 0.281,
+     "downloads": 186,
      "url": "https://obsidian.md/plugins?id=external-vault"
     },
     {
      "id": "fast-external-embed",
      "name": "Fast External Embed",
      "similarity": 0.278,
-     "downloads": 827,
+     "downloads": 850,
      "url": "https://obsidian.md/plugins?id=fast-external-embed"
     }
    ],
@@ -1636,13 +1636,13 @@
   {
    "id": "highlightr-plugin",
    "name": "Highlightr",
-   "downloads": 755769,
-   "weeklyDownloads": 2297,
-   "quietMonths": 36.5,
+   "downloads": 758209,
+   "weeklyDownloads": 2440,
+   "quietMonths": 36.7,
    "lastActivity": "2023-11-15",
-   "openIssues": 80,
-   "stars": 815,
-   "score": 96.1,
+   "openIssues": 81,
+   "stars": 816,
+   "score": 96.2,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=highlightr-plugin",
@@ -1653,13 +1653,13 @@
   {
    "id": "obsidian-mind-map",
    "name": "Mind Map",
-   "downloads": 921469,
-   "weeklyDownloads": 4392,
-   "quietMonths": 33.1,
+   "downloads": 925957,
+   "weeklyDownloads": 4488,
+   "quietMonths": 33.4,
    "lastActivity": "2024-02-25",
    "openIssues": 96,
-   "stars": 1437,
-   "score": 95.5,
+   "stars": 1438,
+   "score": 95.8,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=obsidian-mind-map",
@@ -1670,13 +1670,13 @@
   {
    "id": "calendar",
    "name": "Calendar",
-   "downloads": 3314653,
-   "weeklyDownloads": 17763,
-   "quietMonths": 29.3,
+   "downloads": 3333520,
+   "weeklyDownloads": 18867,
+   "quietMonths": 29.5,
    "lastActivity": "2024-06-22",
    "openIssues": 171,
-   "stars": 2298,
-   "score": 91.6,
+   "stars": 2300,
+   "score": 91.9,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=calendar",
@@ -1687,13 +1687,13 @@
   {
    "id": "obsidian-advanced-slides",
    "name": "Advanced Slides",
-   "downloads": 844105,
-   "weeklyDownloads": 558,
-   "quietMonths": 29,
+   "downloads": 844705,
+   "weeklyDownloads": 600,
+   "quietMonths": 29.3,
    "lastActivity": "2024-06-29",
    "openIssues": 120,
-   "stars": 1263,
-   "score": 89.9,
+   "stars": 1265,
+   "score": 90.2,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=obsidian-advanced-slides",
@@ -1704,13 +1704,13 @@
   {
    "id": "obsidian-banners",
    "name": "Banners",
-   "downloads": 363104,
-   "weeklyDownloads": 735,
-   "quietMonths": 34.4,
+   "downloads": 363860,
+   "weeklyDownloads": 756,
+   "quietMonths": 34.6,
    "lastActivity": "2024-01-18",
    "openIssues": 116,
    "stars": 820,
-   "score": 89.2,
+   "score": 89.5,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=obsidian-banners",
@@ -1721,13 +1721,13 @@
   {
    "id": "obsidian-pandoc",
    "name": "Pandoc Plugin",
-   "downloads": 571495,
-   "weeklyDownloads": 1398,
-   "quietMonths": 30.5,
+   "downloads": 573003,
+   "weeklyDownloads": 1508,
+   "quietMonths": 30.7,
    "lastActivity": "2024-05-15",
    "openIssues": 153,
    "stars": 910,
-   "score": 88.3,
+   "score": 88.6,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=obsidian-pandoc",
@@ -1738,13 +1738,13 @@
   {
    "id": "note-refactor-obsidian",
    "name": "Note Refactor",
-   "downloads": 366682,
-   "weeklyDownloads": 3922,
-   "quietMonths": 34.3,
+   "downloads": 370447,
+   "weeklyDownloads": 3765,
+   "quietMonths": 34.5,
    "lastActivity": "2024-01-22",
    "openIssues": 86,
-   "stars": 650,
-   "score": 88.2,
+   "stars": 652,
+   "score": 88.6,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=note-refactor-obsidian",
@@ -1755,13 +1755,13 @@
   {
    "id": "periodic-notes",
    "name": "Periodic Notes",
-   "downloads": 814190,
-   "weeklyDownloads": 5053,
-   "quietMonths": 27.2,
+   "downloads": 819443,
+   "weeklyDownloads": 5253,
+   "quietMonths": 27.5,
    "lastActivity": "2024-08-23",
    "openIssues": 158,
-   "stars": 1371,
-   "score": 87.3,
+   "stars": 1373,
+   "score": 87.6,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=periodic-notes",
@@ -1772,13 +1772,13 @@
   {
    "id": "remotely-save",
    "name": "Remotely Save",
-   "downloads": 2411109,
-   "weeklyDownloads": 14485,
-   "quietMonths": 24.6,
+   "downloads": 2426778,
+   "weeklyDownloads": 15669,
+   "quietMonths": 24.9,
    "lastActivity": "2024-11-10",
-   "openIssues": 208,
-   "stars": 8371,
-   "score": 85.8,
+   "openIssues": 209,
+   "stars": 8391,
+   "score": 86.1,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=remotely-save",
@@ -1789,12 +1789,12 @@
   {
    "id": "cmenu-plugin",
    "name": "cMenu",
-   "downloads": 245037,
-   "weeklyDownloads": 439,
-   "quietMonths": 50.8,
+   "downloads": 245415,
+   "weeklyDownloads": 378,
+   "quietMonths": 51.1,
    "lastActivity": "2022-09-05",
    "openIssues": 43,
-   "stars": 483,
+   "stars": 484,
    "score": 82.4,
    "provisional": false,
    "evidence": {
@@ -1806,13 +1806,13 @@
   {
    "id": "card-board",
    "name": "CardBoard",
-   "downloads": 190092,
-   "weeklyDownloads": 527,
-   "quietMonths": 33.1,
+   "downloads": 190511,
+   "weeklyDownloads": 419,
+   "quietMonths": 33.4,
    "lastActivity": "2024-02-25",
    "openIssues": 122,
-   "stars": 640,
-   "score": 82,
+   "stars": 641,
+   "score": 82.4,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=card-board",
@@ -1823,13 +1823,13 @@
   {
    "id": "obsidian-charts",
    "name": "Charts",
-   "downloads": 339791,
-   "weeklyDownloads": 1326,
-   "quietMonths": 29.4,
+   "downloads": 341139,
+   "weeklyDownloads": 1348,
+   "quietMonths": 29.6,
    "lastActivity": "2024-06-19",
    "openIssues": 74,
    "stars": 810,
-   "score": 80.4,
+   "score": 80.8,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=obsidian-charts",
@@ -1840,13 +1840,13 @@
   {
    "id": "obsidian-citation-plugin",
    "name": "Citations",
-   "downloads": 246164,
-   "weeklyDownloads": 1121,
-   "quietMonths": 29.6,
+   "downloads": 246946,
+   "weeklyDownloads": 782,
+   "quietMonths": 29.8,
    "lastActivity": "2024-06-13",
    "openIssues": 160,
-   "stars": 1352,
-   "score": 79.8,
+   "stars": 1351,
+   "score": 80.1,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=obsidian-citation-plugin",
@@ -1857,9 +1857,9 @@
   {
    "id": "auto-note-mover",
    "name": "Auto Note Mover",
-   "downloads": 129722,
-   "weeklyDownloads": 724,
-   "quietMonths": 37.2,
+   "downloads": 130445,
+   "weeklyDownloads": 723,
+   "quietMonths": 37.4,
    "lastActivity": "2023-10-25",
    "openIssues": 62,
    "stars": 428,
@@ -1874,13 +1874,13 @@
   {
    "id": "obsidian-dictionary-plugin",
    "name": "Dictionary",
-   "downloads": 233445,
-   "weeklyDownloads": 483,
-   "quietMonths": 33.4,
+   "downloads": 233952,
+   "weeklyDownloads": 507,
+   "quietMonths": 33.7,
    "lastActivity": "2024-02-16",
    "openIssues": 32,
    "stars": 441,
-   "score": 76.9,
+   "score": 77.2,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=obsidian-dictionary-plugin",
@@ -1889,32 +1889,15 @@
    }
   },
   {
-   "id": "multi-column-markdown",
-   "name": "Multi-Column Markdown",
-   "downloads": 227706,
-   "weeklyDownloads": 814,
-   "quietMonths": 30.4,
-   "lastActivity": "2024-05-19",
-   "openIssues": 44,
-   "stars": 437,
-   "score": 74.9,
-   "provisional": false,
-   "evidence": {
-    "directory": "https://obsidian.md/plugins?id=multi-column-markdown",
-    "repository": "https://github.com/ckrobinson/multi-column-markdown",
-    "issues": "https://github.com/ckrobinson/multi-column-markdown/issues"
-   }
-  },
-  {
    "id": "obsidian-auto-link-title",
    "name": "Auto Link Title",
-   "downloads": 397215,
-   "weeklyDownloads": 1395,
-   "quietMonths": 23.5,
+   "downloads": 398660,
+   "weeklyDownloads": 1445,
+   "quietMonths": 23.7,
    "lastActivity": "2024-12-15",
    "openIssues": 79,
    "stars": 709,
-   "score": 74.8,
+   "score": 75.2,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=obsidian-auto-link-title",
@@ -1923,11 +1906,62 @@
    }
   },
   {
+   "id": "multi-column-markdown",
+   "name": "Multi-Column Markdown",
+   "downloads": 228477,
+   "weeklyDownloads": 771,
+   "quietMonths": 30.6,
+   "lastActivity": "2024-05-19",
+   "openIssues": 44,
+   "stars": 437,
+   "score": 75.2,
+   "provisional": false,
+   "evidence": {
+    "directory": "https://obsidian.md/plugins?id=multi-column-markdown",
+    "repository": "https://github.com/ckrobinson/multi-column-markdown",
+    "issues": "https://github.com/ckrobinson/multi-column-markdown/issues"
+   }
+  },
+  {
+   "id": "obsidian-smart-typography",
+   "name": "Smart Typography",
+   "downloads": 181157,
+   "weeklyDownloads": 926,
+   "quietMonths": 32.3,
+   "lastActivity": "2024-03-30",
+   "openIssues": 39,
+   "stars": 345,
+   "score": 74.5,
+   "provisional": false,
+   "evidence": {
+    "directory": "https://obsidian.md/plugins?id=obsidian-smart-typography",
+    "repository": "https://github.com/mgmeyers/obsidian-smart-typography",
+    "issues": "https://github.com/mgmeyers/obsidian-smart-typography/issues"
+   }
+  },
+  {
+   "id": "oz-image-plugin",
+   "name": "Image in Editor",
+   "downloads": 371330,
+   "weeklyDownloads": 660,
+   "quietMonths": 33.9,
+   "lastActivity": "2024-02-10",
+   "openIssues": 10,
+   "stars": 378,
+   "score": 74.4,
+   "provisional": false,
+   "evidence": {
+    "directory": "https://obsidian.md/plugins?id=oz-image-plugin",
+    "repository": "https://github.com/ozntel/oz-image-in-editor-obsidian",
+    "issues": "https://github.com/ozntel/oz-image-in-editor-obsidian/issues"
+   }
+  },
+  {
    "id": "emoji-shortcodes",
    "name": "Emoji Shortcodes",
-   "downloads": 147434,
-   "weeklyDownloads": 701,
-   "quietMonths": 46.8,
+   "downloads": 148144,
+   "weeklyDownloads": 710,
+   "quietMonths": 47,
    "lastActivity": "2023-01-05",
    "openIssues": 24,
    "stars": 233,
@@ -1940,49 +1974,15 @@
    }
   },
   {
-   "id": "obsidian-smart-typography",
-   "name": "Smart Typography",
-   "downloads": 180231,
-   "weeklyDownloads": 845,
-   "quietMonths": 32,
-   "lastActivity": "2024-03-30",
-   "openIssues": 39,
-   "stars": 345,
-   "score": 74.2,
-   "provisional": false,
-   "evidence": {
-    "directory": "https://obsidian.md/plugins?id=obsidian-smart-typography",
-    "repository": "https://github.com/mgmeyers/obsidian-smart-typography",
-    "issues": "https://github.com/mgmeyers/obsidian-smart-typography/issues"
-   }
-  },
-  {
-   "id": "oz-image-plugin",
-   "name": "Image in Editor",
-   "downloads": 370670,
-   "weeklyDownloads": 686,
-   "quietMonths": 33.6,
-   "lastActivity": "2024-02-10",
-   "openIssues": 10,
-   "stars": 378,
-   "score": 74,
-   "provisional": false,
-   "evidence": {
-    "directory": "https://obsidian.md/plugins?id=oz-image-plugin",
-    "repository": "https://github.com/ozntel/oz-image-in-editor-obsidian",
-    "issues": "https://github.com/ozntel/oz-image-in-editor-obsidian/issues"
-   }
-  },
-  {
    "id": "folder-note-plugin",
    "name": "Folder Note",
-   "downloads": 142690,
-   "weeklyDownloads": 192,
-   "quietMonths": 28.4,
+   "downloads": 143000,
+   "weeklyDownloads": 310,
+   "quietMonths": 28.6,
    "lastActivity": "2024-07-20",
    "openIssues": 95,
-   "stars": 486,
-   "score": 73.2,
+   "stars": 487,
+   "score": 73.5,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=folder-note-plugin",
@@ -1993,13 +1993,13 @@
   {
    "id": "pdf-plus",
    "name": "PDF++",
-   "downloads": 910684,
-   "weeklyDownloads": 8943,
-   "quietMonths": 15,
+   "downloads": 918423,
+   "weeklyDownloads": 7739,
+   "quietMonths": 15.2,
    "lastActivity": "2025-08-30",
-   "openIssues": 154,
-   "stars": 2554,
-   "score": 73,
+   "openIssues": 155,
+   "stars": 2563,
+   "score": 73.3,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=pdf-plus",
@@ -2008,32 +2008,15 @@
    }
   },
   {
-   "id": "obsidian-book-search-plugin",
-   "name": "Book Search",
-   "downloads": 242117,
-   "weeklyDownloads": 1070,
-   "quietMonths": 25.5,
-   "lastActivity": "2024-10-16",
-   "openIssues": 77,
-   "stars": 719,
-   "score": 72.9,
-   "provisional": false,
-   "evidence": {
-    "directory": "https://obsidian.md/plugins?id=obsidian-book-search-plugin",
-    "repository": "https://github.com/anpigon/obsidian-book-search-plugin",
-    "issues": "https://github.com/anpigon/obsidian-book-search-plugin/issues"
-   }
-  },
-  {
    "id": "cm-typewriter-scroll-obsidian",
    "name": "Typewriter Scroll",
-   "downloads": 120600,
-   "weeklyDownloads": 815,
-   "quietMonths": 33.2,
+   "downloads": 121407,
+   "weeklyDownloads": 807,
+   "quietMonths": 33.4,
    "lastActivity": "2024-02-23",
    "openIssues": 44,
    "stars": 216,
-   "score": 72.9,
+   "score": 73.3,
    "provisional": false,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=cm-typewriter-scroll-obsidian",
@@ -2042,20 +2025,37 @@
    }
   },
   {
-   "id": "obsidian-icon-shortcodes",
-   "name": "Icon Shortcodes",
-   "downloads": 64930,
-   "weeklyDownloads": 212,
-   "quietMonths": 37.9,
-   "lastActivity": "2023-10-03",
-   "openIssues": 53,
-   "stars": 176,
+   "id": "obsidian-book-search-plugin",
+   "name": "Book Search",
+   "downloads": 243283,
+   "weeklyDownloads": 1166,
+   "quietMonths": 25.7,
+   "lastActivity": "2024-10-16",
+   "openIssues": 77,
+   "stars": 719,
+   "score": 73.2,
+   "provisional": false,
+   "evidence": {
+    "directory": "https://obsidian.md/plugins?id=obsidian-book-search-plugin",
+    "repository": "https://github.com/anpigon/obsidian-book-search-plugin",
+    "issues": "https://github.com/anpigon/obsidian-book-search-plugin/issues"
+   }
+  },
+  {
+   "id": "zoottelkeeper-obsidian-plugin",
+   "name": "Zoottelkeeper Plugin",
+   "downloads": 90128,
+   "weeklyDownloads": 309,
+   "quietMonths": 35.5,
+   "lastActivity": "2023-12-22",
+   "openIssues": 37,
+   "stars": 236,
    "score": 72.2,
    "provisional": false,
    "evidence": {
-    "directory": "https://obsidian.md/plugins?id=obsidian-icon-shortcodes",
-    "repository": "https://github.com/aidenlx/obsidian-icon-shortcodes",
-    "issues": "https://github.com/aidenlx/obsidian-icon-shortcodes/issues"
+    "directory": "https://obsidian.md/plugins?id=zoottelkeeper-obsidian-plugin",
+    "repository": "https://github.com/akosbalasko/zoottelkeeper-obsidian-plugin",
+    "issues": "https://github.com/akosbalasko/zoottelkeeper-obsidian-plugin/issues"
    }
   }
  ],
@@ -2063,7 +2063,7 @@
   {
    "id": "obsidian-full-calendar",
    "name": "Full Calendar",
-   "downloads": 479225,
+   "downloads": 480453,
    "evidence": {
     "directory": "https://obsidian.md/plugins?id=obsidian-full-calendar",
     "repository": "https://github.com/obsidian-community/obsidian-full-calendar"
@@ -2071,8 +2071,8 @@
   }
  ],
  "basis": {
-  "snapshots": 7,
+  "snapshots": 8,
   "firstWeek": "2026-W43",
-  "plugins": 11077
+  "plugins": 11368
  }
 }
