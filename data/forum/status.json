@@ -1,12 +1,12 @@
 {
- "fetchedAt": "2026-12-07T17:47:03.796Z",
+ "fetchedAt": "2026-12-14T23:36:58.075Z",
  "source": "https://forum.obsidian.md",
  "requests": 23,
  "failures": 0,
- "topics": 983,
+ "topics": 977,
  "perCategory": {
-  "8": 633,
-  "10": 350
+  "8": 630,
+  "10": 347
  },
  "kept": "new",
  "state": "ok"
